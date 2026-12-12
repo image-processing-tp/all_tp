@@ -1,0 +1,5 @@
+opencv2/
+opencv/
+__pycache__/
+*.pyc
+.env
